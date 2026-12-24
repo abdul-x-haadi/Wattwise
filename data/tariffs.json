@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "name": "K-Electric residential (A-1) tariff",
+    "currency": "PKR",
+    "notified_date": "2026-02-12",
+    "last_checked": "2026-12-25",
+    "status_note": "S.R.O. 279(I)/2026 was the schedule linked from K-Electric's own tariff page when last checked. Adjustments and taxes change more often than the base rates."
+  },
+  "sources": {
+    "sro279": {"title": "S.R.O. 279(I)/2026, Annex-C: GoP Applicable Schedule of Tariff for K-Electric Consumers", "date": "2026-02-12", "url": "https://ke.com.pk/wp-content/uploads/2026/02/SRO-279I-dated-Feb-12-2026-2.pdf", "kind": "official"},
+    "sro2353": {"title": "S.R.O. 2353(I)/2026: Forward-Looking Fuel Charges Adjustment", "date": "2026-12-08", "url": "https://nepra.org.pk/tariff/Tariff/Notifications/2026/12%20Dec/SRO2353(I)2026%20FFCA%20XWDISCOs%20Oct-2026%20to%20Dec-2026%20Dated%2008-12-2026.PDF", "kind": "official"},
+    "sro2356": {"title": "S.R.O. 2356(I)/2026: Quarterly adjustment, 3rd quarter of CY 2026", "date": "2026-12-09", "url": "https://ke.com.pk/wp-content/uploads/2026/12/SRO-2356I-2026-Dated-09-12-2026.pdf", "kind": "official"},
+    "ke_tariff": {"title": "K-Electric tariff structure page (electricity duty, income tax, peak hours)", "date": "2026-12-25", "url": "https://www.ke.com.pk/customer-services/tariff-structure/", "kind": "official"},
+    "ke_faq": {"title": "K-Electric FAQs (consumer categories, GST, fixed charges, MUCT)", "date": "2026-12-25", "url": "https://ke.com.pk/faqs/", "kind": "official"},
+    "dss_press": {"title": "Dawn: Power users to continue paying debt surcharge", "date": "2026-01-15", "url": "https://www.dawn.com/news/1967028/power-users-to-continue-paying-debt-surcharge", "kind": "press"}
+  },
+  "categories": {
+    "lifeline": {
+      "label": "Lifeline",
+      "slab_method": "single_rate",
+      "max_units": 100,
+      "fallback": "protected",
+      "slabs": [
+        {"upto": 50, "rate": 3.95, "fixed_per_kw": 0},
+        {"upto": 100, "rate": 7.74, "fixed_per_kw": 0}
+      ],
+      "source": "sro279"
+    },
+    "protected": {
+      "label": "Protected",
+      "slab_method": "previous_slab_benefit",
+      "max_units": 200,
+      "fallback": "unprotected",
+      "slabs": [
+        {"upto": 100, "rate": 10.54, "fixed_per_kw": 200},
+        {"upto": 200, "rate": 13.01, "fixed_per_kw": 300}
+      ],
+      "source": "sro279"
+    },
+    "unprotected": {
+      "label": "Unprotected",
+      "slab_method": "single_rate",
+      "max_units": null,
+      "fallback": null,
+      "slabs": [
+        {"upto": 100, "rate": 22.44, "fixed_per_kw": 275},
+        {"upto": 200, "rate": 28.91, "fixed_per_kw": 300},
+        {"upto": 300, "rate": 33.10, "fixed_per_kw": 350},
+        {"upto": 400, "rate": 36.46, "fixed_per_kw": 400},
+        {"upto": 500, "rate": 38.95, "fixed_per_kw": 500},
+        {"upto": 600, "rate": 40.22, "fixed_per_kw": 675},
+        {"upto": 700, "rate": 41.85, "fixed_per_kw": 675},
+        {"upto": null, "rate": 47.20, "fixed_per_kw": 675}
+      ],
+      "source": "sro279"
+    },
+    "tou": {
+      "label": "Time of Use (5 kW and above)",
+      "slab_method": "time_of_use",
+      "max_units": null,
+      "fallback": null,
+      "peak_rate": 46.85,
+      "offpeak_rate": 34.53,
+      "fixed_per_kw": 675,
+      "fixed_load_factor": 0.5,
+      "source": "sro279"
+    }
+  },
+  "minimum_charge": {"single": 75, "three": 150, "source": "sro279", "note": "Only where no monthly fixed charge applies."},
+  "per_unit_adjustments": [
+    {"id": "fca", "label": "Fuel charges adjustment (FFCA)", "rates": {"lifeline": 0, "protected": 2.86, "unprotected": 2.86, "tou": 2.86}, "valid_from": "2026-12-01", "valid_to": "2027-02-28", "source": "sro2353", "confidence": "official"},
+    {"id": "qta", "label": "Quarterly tariff adjustment (QTA)", "rates": {"lifeline": 0, "protected": 1.1948, "unprotected": 1.1948, "tou": 1.1948}, "valid_from": "2026-12-01", "valid_to": "2027-02-28", "source": "sro2356", "confidence": "official"},
+    {"id": "dss", "label": "Debt service surcharge (PHL)", "rates": {"lifeline": 0, "protected": 3.23, "unprotected": 3.23, "tou": 3.23}, "valid_from": "2026-01-01", "valid_to": null, "source": "dss_press", "confidence": "press"}
+  ],
+  "taxes": {
+    "electricity_duty": {"label": "Electricity duty", "rate": 0.015, "base": "variable charges", "source": "ke_tariff"},
+    "gst": {"label": "General sales tax (GST)", "rate": 0.18, "base": "electricity charges, adjustments and duty", "source": "ke_faq"},
+    "income_tax": {"label": "Advance income tax (Sec. 235)", "rate_inactive": 0.075, "rate_active": 0, "threshold": 25000, "source": "ke_tariff"},
+    "muct": {"label": "Municipal charges (MUCT, KMC)", "slabs": [[100, 0], [200, 20], [300, 40], [400, 100], [500, 125], [600, 150], [700, 175], [null, 300]], "source": "ke_faq", "note": "Not charged in cantonment areas, Hub, Uthal or Gharo."}
+  },
+  "peak_hours": {
+    "summer": {"months": [4, 5, 6, 7, 8, 9, 10], "start": "18:30", "end": "22:30"},
+    "winter": {"months": [11, 12, 1, 2, 3], "start": "18:00", "end": "22:00"},
+    "source": "ke_tariff"
+  },
+  "not_included": ["PTV licence fee", "Arrears and late payment surcharge", "Instalments, meter rent or bank charges", "Incremental-consumption package discounts", "Prior-period corrections"]
+}

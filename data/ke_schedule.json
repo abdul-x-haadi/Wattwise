@@ -1,0 +1,6524 @@
+{
+ "meta": {
+  "title": "Load-shed Schedule for KE territory",
+  "publisher": "K-Electric",
+  "kind": "official",
+  "effective_date": "2026-10-23",
+  "retrieved_date": "2026-12-25",
+  "source_url": "https://www.ke.com.pk/wp-content/uploads/2026/10/LSM-Oct-2028.pdf",
+  "source_page": "https://www.ke.com.pk/customer-services/load-shed-schedule/",
+  "note": "Published timings are tentative and may vary slightly. This is not a live outage feed."
+ },
+ "feeders": [
+  {
+   "feeder": "ABBAS BAWAZIR +",
+   "grid": "AIRPORT",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "AIRPORT TELEPHONE EXCHANGE",
+   "grid": "AIRPORT",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "BARELLI COLONY",
+   "grid": "AIRPORT",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "BAZM E FATIMA RMU (Ex- SIDDIQIA MASJID RMU)",
+   "grid": "AIRPORT",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "BLOCK # 5 RMU",
+   "grid": "AIRPORT",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "CANTT PUMPING",
+   "grid": "AIRPORT",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "FALAK NAZ",
+   "grid": "AIRPORT",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "KMC BOOSTING +",
+   "grid": "AIRPORT",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "NATHA KHAN RMU",
+   "grid": "AIRPORT",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "RETA PLOT",
+   "grid": "AIRPORT",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "ROSHANABAD",
+   "grid": "AIRPORT",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "SADAT COLONY",
+   "grid": "AIRPORT",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "TANGA STAND",
+   "grid": "AIRPORT",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "BABA WILAYAT ALI SHAH",
+   "grid": "AIRPORT 2",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "BAGH E MALIR +",
+   "grid": "AIRPORT 2",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "BARAF KHANA (Ex-ZAM ZAM ICE )",
+   "grid": "AIRPORT 2",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "CHATTAI GROUND (Ex-KOUSAR ICE)",
+   "grid": "AIRPORT 2",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "F SOUTH",
+   "grid": "AIRPORT 2",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "GHAZI TOWN",
+   "grid": "AIRPORT 2",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "HAFIZ SWEETS (Ex-POLICE STATION )",
+   "grid": "AIRPORT 2",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "KALA BOARD CENTRE",
+   "grid": "AIRPORT 2",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "MALIR CITY",
+   "grid": "AIRPORT 2",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "MALIR WIRLESS",
+   "grid": "AIRPORT 2",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "PEER MAHFOOZ",
+   "grid": "AIRPORT 2",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "PUNJAB TOWN",
+   "grid": "AIRPORT 2",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "RAZA RESIDENCY",
+   "grid": "AIRPORT 2",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "SALMAN GARDEN",
+   "grid": "AIRPORT 2",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "SHAMSI SOCIETY 2",
+   "grid": "AIRPORT 2",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "UMAIR ALI RMU (Ex-GULSHAN E AKBAR RMU)",
+   "grid": "AIRPORT 2",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "UMAR KHUSHK",
+   "grid": "AIRPORT 2",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "BANTWA S/S",
+   "grid": "AZIZABAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "BOORE KHAN +",
+   "grid": "AZIZABAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "GUL NOOR ICE",
+   "grid": "AZIZABAD",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "NORTH VISTA",
+   "grid": "AZIZABAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "TELENOR PMT",
+   "grid": "AZIZABAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "AFRIDI COLONY",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "AKRAM STORE RMU",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "AL-FAWAD MEDICAL",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "ALIF LAILA",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "AMAZON",
+   "grid": "BALDIA",
+   "slots": [
+    "07:35-10:35",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "BILAL COACH",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "EID GAH",
+   "grid": "BALDIA",
+   "slots": [
+    "07:35-10:35",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "FAQIR COLONY",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "GOL SABEEL (Ex-BAHAWALPUR)",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "HAPPY PAN HOUSE",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "HARYANA COLONY",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "IQBAL ROAD PMT",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "ITTEHAD COTTAGE INDUSTRY",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "KOHINOOR 2",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "MALIK CHOWK",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "MANSOOR SHER RMU",
+   "grid": "BALDIA",
+   "slots": [
+    "07:35-10:35",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "MASJID-E-AKBER",
+   "grid": "BALDIA",
+   "slots": [
+    "07:35-10:35",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "MOMINABAD",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "MUSHARAF COLONY RMU",
+   "grid": "BALDIA",
+   "slots": [
+    "07:35-10:35",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "NAVAL LOW COST",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "NAVY HOUSING SCHEME (Ex. PAKISTAN NAVY HOUSING SCHEME)",
+   "grid": "BALDIA",
+   "slots": [
+    "11:35-13:05",
+    "16:05-17:35",
+    "19:05-20:35",
+    "21:35-23:05"
+   ]
+  },
+  {
+   "feeder": "NOORANI MASJID RMU",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "NORTHERN ELECTRIC",
+   "grid": "BALDIA",
+   "slots": [
+    "11:35-13:05",
+    "16:05-17:35",
+    "19:05-20:35",
+    "21:35-23:05"
+   ]
+  },
+  {
+   "feeder": "PAKISTAN BAZAR",
+   "grid": "BALDIA",
+   "slots": [
+    "07:35-10:35",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "QAIM KHANI POLE 23",
+   "grid": "BALDIA",
+   "slots": [
+    "07:35-10:35",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "QUTBI HOTEL",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "RAEES AMROHI",
+   "grid": "BALDIA",
+   "slots": [
+    "07:35-09:05",
+    "14:35-16:05",
+    "17:35-19:35",
+    "20:35-21:35"
+   ]
+  },
+  {
+   "feeder": "RIAZABAD BUS STOP RMU",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "SADULLAH GOTH",
+   "grid": "BALDIA",
+   "slots": [
+    "07:35-10:35",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "SAEEDABAD",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "SAFFRON ENGINEERING RMU",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "SECTOR-21",
+   "grid": "BALDIA",
+   "slots": [
+    "07:35-10:35",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "SINDH CONSTABULARY",
+   "grid": "BALDIA",
+   "slots": [
+    "07:35-10:35",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "SUPARCO ROAD POLE-1",
+   "grid": "BALDIA",
+   "slots": [
+    "07:35-10:35",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "TORI BANGUSH",
+   "grid": "BALDIA",
+   "slots": [
+    "07:35-10:35",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "USMAN-E-GHANI RMU",
+   "grid": "BALDIA",
+   "slots": [
+    "07:35-10:35",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "YASOOB BUS STOP RMU",
+   "grid": "BALDIA",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "CHAPTER SCHOOL",
+   "grid": "BALOCH COLONY",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "PESHAWARI ICE CREAM RMU",
+   "grid": "BALOCH COLONY",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "RAO R.M.U",
+   "grid": "BALOCH COLONY",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "A-1 CENTER",
+   "grid": "CIVIC CENTER",
+   "slots": [
+    "08:05-11:05",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "CHAWLA FLATE",
+   "grid": "CIVIC CENTER",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "EAGLE SQUAD +",
+   "grid": "CIVIC CENTER",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "GHOUSIA BAKERY",
+   "grid": "CIVIC CENTER",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "KARNAL BASTI",
+   "grid": "CIVIC CENTER",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "MILK PLANT (Ex PANAMA) +",
+   "grid": "CIVIC CENTER",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "PARAS",
+   "grid": "CIVIC CENTER",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "QDC +",
+   "grid": "CIVIC CENTER",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "RUKUNUDDIN",
+   "grid": "CIVIC CENTER",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "TIME PRESS",
+   "grid": "CIVIC CENTER",
+   "slots": [
+    "08:05-11:05",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "LAL MASJID",
+   "grid": "CIVIL AVIATION",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "SAUDABAD PUMPING",
+   "grid": "CIVIL AVIATION",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "CALTEX",
+   "grid": "CLIFTON",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "KEMARI CENTRE",
+   "grid": "CLIFTON",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "MASON ROAD RMU",
+   "grid": "CLIFTON",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "MINISTER RESIDENCY",
+   "grid": "CLIFTON",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "MUNDRA CHOWK 1",
+   "grid": "CLIFTON",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "MUNDRA CHOWK 2 +",
+   "grid": "CLIFTON",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "POONA WALA",
+   "grid": "CLIFTON",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "SHEEREN JINNAH",
+   "grid": "CLIFTON",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "SIKANDERABAD 2 RMU",
+   "grid": "CLIFTON",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "ARMY HOUSE",
+   "grid": "DEFENCE",
+   "slots": [
+    "10:05-13:35",
+    "15:05-18:35",
+    "19:35-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "MADARSA TALEEM UL QURAN",
+   "grid": "DHABEJI",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "ZAREEN COLONY + (Ex-PAK IND GASES 2)",
+   "grid": "DHABEJI",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "HYDRO CARBON",
+   "grid": "ELENDER RD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "IQBAL CENTER",
+   "grid": "ELENDER RD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "MEHRAB KHAN",
+   "grid": "ELENDER RD",
+   "slots": [
+    "08:05-11:05",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "RAILWAY COLONY",
+   "grid": "ELENDER RD",
+   "slots": [
+    "10:05-13:35",
+    "15:05-18:35",
+    "19:35-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "STATE BANK BANGLOWS",
+   "grid": "ELENDER RD",
+   "slots": [
+    "10:05-11:35",
+    "15:05-17:05",
+    "19:05-20:35",
+    "21:35-22:35"
+   ]
+  },
+  {
+   "feeder": "TIBET CENTER",
+   "grid": "ELENDER RD",
+   "slots": [
+    "10:05-13:35",
+    "15:05-18:35",
+    "19:35-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "VISHAN DAS",
+   "grid": "ELENDER RD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "YWCA",
+   "grid": "ELENDER RD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "BASRA SOAP",
+   "grid": "FEDERAL A",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "DELUX TOWN",
+   "grid": "FEDERAL A",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "GABOL TOWN",
+   "grid": "FEDERAL A",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "GULSHAN VIEW",
+   "grid": "FEDERAL A",
+   "slots": [
+    "10:05-13:35",
+    "15:05-18:35",
+    "19:35-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "KHAN BROTHERS",
+   "grid": "FEDERAL A",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "SHUMAIL COMPLEX",
+   "grid": "FEDERAL A",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "AL-AKHWAN MASJID",
+   "grid": "FEDERAL B",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "AL-ASIF SQ",
+   "grid": "FEDERAL B",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "AL-MADINA GODHRA",
+   "grid": "FEDERAL B",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "DENTAL COLLEGE",
+   "grid": "FEDERAL B",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "NEW KARACHI",
+   "grid": "FEDERAL B",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "PLASTIC CRAFTER",
+   "grid": "FEDERAL B",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "POLE-20",
+   "grid": "FEDERAL B",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "RIG",
+   "grid": "FEDERAL B",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "SHAH KHALID COLONY (ROSHAN BAGH)",
+   "grid": "FEDERAL B",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "SHAMSI GARMENT",
+   "grid": "FEDERAL B",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "AGHA SHAHI",
+   "grid": "GADAP",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "DANISH FARM RMU + (Ex-O/H POLE-1)",
+   "grid": "GADAP",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "DEH SHAH MUREED",
+   "grid": "GADAP",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "HUDERWAH RMU",
+   "grid": "GADAP",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "LUBNA FARM",
+   "grid": "GADAP",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "WAPDA",
+   "grid": "GADAP",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "ADAMJEE SCIENCE COLLEGE",
+   "grid": "GARDEN EAST",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "AMBA JEE VILLA JEE",
+   "grid": "GARDEN EAST",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "ANA CROWN RMU (ex - Ghanchi para)",
+   "grid": "GARDEN EAST",
+   "slots": [
+    "10:05-11:35",
+    "15:05-17:05",
+    "19:05-20:35",
+    "21:35-22:35"
+   ]
+  },
+  {
+   "feeder": "AZEEM PLAZA",
+   "grid": "GARDEN EAST",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "BANDOOQ WALA",
+   "grid": "GARDEN EAST",
+   "slots": [
+    "10:05-13:35",
+    "15:05-18:35",
+    "19:35-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "CITY GOVERNMENT PRESS",
+   "grid": "GARDEN EAST",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "ISMAILIA PLATINIUM",
+   "grid": "GARDEN EAST",
+   "slots": [
+    "10:05-13:35",
+    "15:05-18:35",
+    "19:35-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "NAGORI HOSPITAL RMU",
+   "grid": "GARDEN EAST",
+   "slots": [
+    "10:05-11:35",
+    "15:05-17:05",
+    "19:05-20:35",
+    "21:35-22:35"
+   ]
+  },
+  {
+   "feeder": "PASBAN MASJID",
+   "grid": "GARDEN EAST",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "QASIM BHAI MOOSA BHAI +",
+   "grid": "GARDEN EAST",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "RAM SUAMI",
+   "grid": "GARDEN EAST",
+   "slots": [
+    "10:05-11:35",
+    "15:05-17:05",
+    "19:05-20:35",
+    "21:35-22:35"
+   ]
+  },
+  {
+   "feeder": "REXER LANE",
+   "grid": "GARDEN EAST",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "SALEEM TERRACE",
+   "grid": "GARDEN EAST",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "ZOO S/S",
+   "grid": "GARDEN EAST",
+   "slots": [
+    "10:05-11:35",
+    "15:05-17:05",
+    "19:05-20:35",
+    "21:35-22:35"
+   ]
+  },
+  {
+   "feeder": "LASHARI GOTH",
+   "grid": "GHARO",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "KHYABAN-E-HAFIZ",
+   "grid": "GIZRI",
+   "slots": [
+    "10:05-13:35",
+    "15:05-18:35",
+    "19:35-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "P & T COLONY",
+   "grid": "GIZRI",
+   "slots": [
+    "10:05-13:35",
+    "15:05-18:35",
+    "19:35-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "PARSI TRUST",
+   "grid": "GIZRI",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "ABDUL GHANI",
+   "grid": "GULISTAN E JOHAR",
+   "slots": [
+    "07:35-08:35",
+    "10:35-11:35",
+    "16:05-18:05",
+    "19:35-21:35"
+   ]
+  },
+  {
+   "feeder": "AFNAN +",
+   "grid": "GULISTAN E JOHAR",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "AREESHA CHS (Ex-JOHAR COMPLEX )",
+   "grid": "GULISTAN E JOHAR",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "BITHAIYABAD",
+   "grid": "GULISTAN E JOHAR",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "CROWN GARDEN",
+   "grid": "GULISTAN E JOHAR",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "DUBAI MALL",
+   "grid": "GULISTAN E JOHAR",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "GUL HOUSES",
+   "grid": "GULISTAN E JOHAR",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "MARORA",
+   "grid": "GULISTAN E JOHAR",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "MATRALOGICAL DEPT +",
+   "grid": "GULISTAN E JOHAR",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "PEHELWAN GOTH (Ex. SAFARI BLESSINGS(Ex- RABIA ASSOCIATES)",
+   "grid": "GULISTAN E JOHAR",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "PIA SOCIETY",
+   "grid": "GULISTAN E JOHAR",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "PINK PARK",
+   "grid": "GULISTAN E JOHAR",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "PREM VILLAS",
+   "grid": "GULISTAN E JOHAR",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "QALANDARABAD",
+   "grid": "GULISTAN E JOHAR",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "SUPARCO",
+   "grid": "GULISTAN E JOHAR",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "AZEEM PARK",
+   "grid": "GULSHAN",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "MUJAHID COLONY",
+   "grid": "GULSHAN",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "PIPE FACTORY",
+   "grid": "GULSHAN",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "SHANTI NAGAR",
+   "grid": "GULSHAN",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "ABDULLAH GABOL VILLAGE (Ex-SECTOR Y)",
+   "grid": "GULSHAN-E-MAYMAR",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "AHSANABAD PHASE-IV",
+   "grid": "GULSHAN-E-MAYMAR",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "ALKARAM TOWEL +",
+   "grid": "GULSHAN-E-MAYMAR",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "ASLAM PERVAIZ",
+   "grid": "GULSHAN-E-MAYMAR",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "BASHIR CHOWK",
+   "grid": "GULSHAN-E-MAYMAR",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "CHAMBELI",
+   "grid": "GULSHAN-E-MAYMAR",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "CRYSTAL ICE",
+   "grid": "GULSHAN-E-MAYMAR",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "GARDEN CITY",
+   "grid": "GULSHAN-E-MAYMAR",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "GHANIABAD (Ex-SECTOR R)",
+   "grid": "GULSHAN-E-MAYMAR",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "NORTHERN BYPASS",
+   "grid": "GULSHAN-E-MAYMAR",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "PAK STEEL YARD RMU",
+   "grid": "GULSHAN-E-MAYMAR",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "QUETTA TOWN",
+   "grid": "GULSHAN-E-MAYMAR",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "SAIFAL GOTH",
+   "grid": "GULSHAN-E-MAYMAR",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "UROOJ GARMENTS",
+   "grid": "GULSHAN-E-MAYMAR",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "VEY WATER",
+   "grid": "GULSHAN-E-MAYMAR",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "WASI COUNTRY PARK",
+   "grid": "GULSHAN-E-MAYMAR",
+   "slots": [
+    "12:05-13:35",
+    "16:35-18:05",
+    "19:05-21:05",
+    "22:05-23:05"
+   ]
+  },
+  {
+   "feeder": "FOUNDATION ENGINEERING",
+   "grid": "HAROONABAD",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "NITAL COLONY",
+   "grid": "HAROONABAD",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "PEERABAD",
+   "grid": "HAROONABAD",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "AL KHAIR BAKERS",
+   "grid": "HOSPITAL",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "BILLYS` PARADISE",
+   "grid": "HOSPITAL",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "Callachi (CHS)",
+   "grid": "HOSPITAL",
+   "slots": [
+    "07:35-08:35",
+    "10:35-11:35",
+    "16:05-18:05",
+    "19:35-21:35"
+   ]
+  },
+  {
+   "feeder": "HUSSAIN HAZARA GOTH",
+   "grid": "HOSPITAL",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "RABIA CITY 1",
+   "grid": "HOSPITAL",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "SHALIMAR RMU",
+   "grid": "HOSPITAL",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "USMAN TERRACE",
+   "grid": "HOSPITAL",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "ALLAHABAD TOWN RMU",
+   "grid": "HUB CHOWKI",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "BALOUCHISTAN PARTICAL BOARD",
+   "grid": "HUB CHOWKI",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "INTERNATIONAL GUM (Ex-BELA ENGINEERING)",
+   "grid": "HUB CHOWKI",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "JUMA KHAN RMU",
+   "grid": "HUB CHOWKI",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "LATEEF JUTE +",
+   "grid": "HUB CHOWKI",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "MANGIYANI RMU",
+   "grid": "HUB CHOWKI",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "NP WATER PROOF",
+   "grid": "HUB CHOWKI",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "PAWEL CELL",
+   "grid": "HUB CHOWKI",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "SAKRAN (Ex-MENGALABAD RMU)",
+   "grid": "HUB CHOWKI",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "ARMY FLATES",
+   "grid": "JACOBLINE",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "COP RMU",
+   "grid": "JACOBLINE",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "DMC HOSTLE",
+   "grid": "JACOBLINE",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "FAZAL PAN RMU",
+   "grid": "JACOBLINE",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "JACOBLINE COMPLEX 1",
+   "grid": "JACOBLINE",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "KDA LOW COAST",
+   "grid": "JACOBLINE",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "OLD JACOBLINE",
+   "grid": "JACOBLINE",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "PECHS BLOCK 2",
+   "grid": "JACOBLINE",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "SULEMAN ARCADE",
+   "grid": "JACOBLINE",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "SWEEPER QUARTER",
+   "grid": "JACOBLINE",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "WATER BOOSTING",
+   "grid": "JACOBLINE",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "BALOCH HOTEL RMU +",
+   "grid": "JAIL ROAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "CLAYTON QUARTER",
+   "grid": "JAIL ROAD",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "HAJI MUREED GOTH",
+   "grid": "JAIL ROAD",
+   "slots": [
+    "08:05-11:05",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "KHALID NAGORI (Ex-BAGHDADI MASJID)",
+   "grid": "JAIL ROAD",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "NAGWAN VILLAGE",
+   "grid": "JAIL ROAD",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "NOORI BABA RMU",
+   "grid": "JAIL ROAD",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "PEETAL GALI",
+   "grid": "JAIL ROAD",
+   "slots": [
+    "08:05-11:05",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "RASOOL BAGH",
+   "grid": "JAIL ROAD",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "REHBAR CLUB S/S",
+   "grid": "JAIL ROAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "REHMANIA GARDEN",
+   "grid": "JAIL ROAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "SANITARY SHOP (Ex-Agha Khan 1 SS)",
+   "grid": "JAIL ROAD",
+   "slots": [
+    "08:05-11:05",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "SOCIETY CINEMA",
+   "grid": "JAIL ROAD",
+   "slots": [
+    "10:05-13:35",
+    "15:05-18:35",
+    "19:35-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "TALIB COLONY RMU",
+   "grid": "JAIL ROAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "WAQAS CNG",
+   "grid": "JAIL ROAD",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "BISMILLAH MARKET",
+   "grid": "KDA",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "FANCY HEIGHT",
+   "grid": "KDA",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "FRUIT MANDI + (Ex. HADIABAD)",
+   "grid": "KDA",
+   "slots": [
+    "07:35-08:35",
+    "10:35-11:35",
+    "16:05-18:05",
+    "19:35-21:35"
+   ]
+  },
+  {
+   "feeder": "GANHWAR KHAN GABOL + (Ex. KIRAN HOSPITAL)",
+   "grid": "KDA",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "JEEVANI HEIGHT",
+   "grid": "KDA",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "JHANJHAR",
+   "grid": "KDA",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "KAKA KHAIL +",
+   "grid": "KDA",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "MEERUTH SOCIETY",
+   "grid": "KDA",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "NEW SABZI MANDI",
+   "grid": "KDA",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "NEW ZAKIRIA GOTH",
+   "grid": "KDA",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "PRINCE ALI",
+   "grid": "KDA",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "RUPALI RMU",
+   "grid": "KDA",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "SACHAL SARMAST + (Ex. AFGHAN BASTI)",
+   "grid": "KDA",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "SAIMA VILLAS",
+   "grid": "KDA",
+   "slots": [
+    "07:35-08:35",
+    "10:35-11:35",
+    "16:05-18:05",
+    "19:35-21:35"
+   ]
+  },
+  {
+   "feeder": "SUPER HIGH WAY PUMPING",
+   "grid": "KDA",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "500 QUARTER",
+   "grid": "KEPZ",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "52 A +",
+   "grid": "KEPZ",
+   "slots": [
+    "07:35-08:35",
+    "10:35-11:35",
+    "16:05-18:05",
+    "19:35-21:35"
+   ]
+  },
+  {
+   "feeder": "BOSTRIAL JAIL",
+   "grid": "KEPZ",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "CATTLE COLONY",
+   "grid": "KEPZ",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "FAST RMU",
+   "grid": "KEPZ",
+   "slots": [
+    "07:35-08:35",
+    "10:35-11:35",
+    "16:05-18:05",
+    "19:35-21:35"
+   ]
+  },
+  {
+   "feeder": "INTERNATIONAL INDUSTRIES LIMITED (IIL)",
+   "grid": "KEPZ",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "KMC ABITAR",
+   "grid": "KEPZ",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "LABOUR FLATE +",
+   "grid": "KEPZ",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "MAJEED COLONY",
+   "grid": "KEPZ",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "MEDICOS",
+   "grid": "KEPZ",
+   "slots": [
+    "07:35-08:35",
+    "10:35-11:35",
+    "16:05-18:05",
+    "19:35-21:35"
+   ]
+  },
+  {
+   "feeder": "MUZZAFRABAD",
+   "grid": "KEPZ",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "ROAD 2 RMU",
+   "grid": "KEPZ",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "SHAH LATIF TOWN",
+   "grid": "KEPZ",
+   "slots": [
+    "07:35-08:35",
+    "10:35-11:35",
+    "16:05-18:05",
+    "19:35-21:35"
+   ]
+  },
+  {
+   "feeder": "SINDH AL-KALIES",
+   "grid": "KEPZ",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "36 B RMU +",
+   "grid": "KORANGI EAST",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "7 A RMU",
+   "grid": "KORANGI EAST",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "AMALGAMATED",
+   "grid": "KORANGI EAST",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "BURMI COLONY RMU (Ex-DARUL ULLOM)",
+   "grid": "KORANGI EAST",
+   "slots": [
+    "07:35-08:35",
+    "10:35-11:35",
+    "16:05-18:05",
+    "19:35-21:35"
+   ]
+  },
+  {
+   "feeder": "J 1 AREA RMU",
+   "grid": "KORANGI EAST",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "LASI RMU",
+   "grid": "KORANGI EAST",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "MILLAT TOWN RMU",
+   "grid": "KORANGI EAST",
+   "slots": [
+    "07:35-08:35",
+    "10:35-11:35",
+    "16:05-18:05",
+    "19:35-21:35"
+   ]
+  },
+  {
+   "feeder": "MOON LIGHT",
+   "grid": "KORANGI EAST",
+   "slots": [
+    "07:35-08:35",
+    "10:35-11:35",
+    "16:05-18:05",
+    "19:35-21:35"
+   ]
+  },
+  {
+   "feeder": "NATIONAL MEDICAL CENTRE RMU",
+   "grid": "KORANGI EAST",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "NOOR BHAI",
+   "grid": "KORANGI EAST",
+   "slots": [
+    "07:35-08:35",
+    "10:35-11:35",
+    "16:05-18:05",
+    "19:35-21:35"
+   ]
+  },
+  {
+   "feeder": "OPEL LAB",
+   "grid": "KORANGI EAST",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "ROTI PLANT +",
+   "grid": "KORANGI EAST",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "SECTOR 10 RMU",
+   "grid": "KORANGI EAST",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "ZAFAR ICE",
+   "grid": "KORANGI EAST",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "ZAMANABAD RMU",
+   "grid": "KORANGI EAST",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "5-C BILAL ABAD (Ex-BANK ALFALAH)",
+   "grid": "KORANGI SOUTH",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "51 - C (Ex-KORANGI TELEPHONE EXCHANGE # 03)",
+   "grid": "KORANGI SOUTH",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "ALI AKBER SHAH",
+   "grid": "KORANGI SOUTH",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "BARAY WALA RMU",
+   "grid": "KORANGI SOUTH",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "CHINIOT HOSPITAL",
+   "grid": "KORANGI SOUTH",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "D AREA",
+   "grid": "KORANGI SOUTH",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "G,MARKET",
+   "grid": "KORANGI SOUTH",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "GHALIB CINEMA",
+   "grid": "KORANGI SOUTH",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "GHOUS PAK ROAD RMU",
+   "grid": "KORANGI SOUTH",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "GULISTAN MARKET RMU",
+   "grid": "KORANGI SOUTH",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "JUMMA VILLAGE",
+   "grid": "KORANGI SOUTH",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "KORANGI TELEPHONE EXCHANGE # 03 (Ex-51 - C)",
+   "grid": "KORANGI SOUTH",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "LANDHI C",
+   "grid": "KORANGI SOUTH",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "M SHARIF RMU",
+   "grid": "KORANGI SOUTH",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "OLD THANA",
+   "grid": "KORANGI SOUTH",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "RIAZ HOTEL RMU",
+   "grid": "KORANGI SOUTH",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "SOHAIL SHAMSI",
+   "grid": "KORANGI SOUTH",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "TASVEER MEHAL",
+   "grid": "KORANGI SOUTH",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "VOCATIONAL INSTITUTE",
+   "grid": "KORANGI SOUTH",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "33/E",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "ABU-ZAR BAKERY",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "ANWAR MAMA PMT",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "ARA MACHINE",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "ASSOCIATE GLASS",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "BILAL CHOWRANGI",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "FOUNDATION GAS",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "GAS TURBINE",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "ITTEHAD OIL",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "JAMIL MASJID RMU (Ex- REHMANIYA MASJID)",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "K-1 CENTRE PMT",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "KHADDA ABADI",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "KORANGI TELEPHONE EXCHANGE # 1",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "KORANGI ZOO",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "LAAL MUHAMMED GOTH",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "NUCLES HOUSE",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "PAK HYE OIL",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "PAKHTOON CHOWK",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "07:35-08:35",
+    "10:35-11:35",
+    "16:05-18:05",
+    "19:35-21:35"
+   ]
+  },
+  {
+   "feeder": "POLE ,56",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "ZIA COLONY",
+   "grid": "KORANGI TOWN",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "AMEEN MAZDA",
+   "grid": "LABOUR SQUARE",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "HAIDERY WOOD",
+   "grid": "LABOUR SQUARE",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "IRFAN STEEL",
+   "grid": "LABOUR SQUARE",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "KARACHI POLYTECHNIC INSTITUTE (KPI)",
+   "grid": "LABOUR SQUARE",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "KDA PUMPING STATION BALDIA",
+   "grid": "LABOUR SQUARE",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "MANZOOR TRADERS",
+   "grid": "LABOUR SQUARE",
+   "slots": [
+    "07:35-10:35",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "MEHTAB INDUSTRY",
+   "grid": "LABOUR SQUARE",
+   "slots": [
+    "07:35-10:35",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "MS CATTS",
+   "grid": "LABOUR SQUARE",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "SUN RISE",
+   "grid": "LABOUR SQUARE",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "3A RMU",
+   "grid": "LANDHI",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "AL-SYED CENTRE",
+   "grid": "LANDHI",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "ALI BROHI RMU",
+   "grid": "LANDHI",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "ATLAS AUTOS",
+   "grid": "LANDHI",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "BALDIA SCHOOL RMU",
+   "grid": "LANDHI",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "CONCRETE ENGG",
+   "grid": "LANDHI",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "DEH LANDHI",
+   "grid": "LANDHI",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "FAZAL SHAFIQ",
+   "grid": "LANDHI",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "FIRDOUS TEXTILE +",
+   "grid": "LANDHI",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "GREEN PARK CITY",
+   "grid": "LANDHI",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "GULSHAN E ASKARI",
+   "grid": "LANDHI",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "HUSSAIN 3 +",
+   "grid": "LANDHI",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "KDA WATER PUMP",
+   "grid": "LANDHI",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "KHAWAJA AUTOS",
+   "grid": "LANDHI",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "KHURRAMABAD RMU",
+   "grid": "LANDHI",
+   "slots": [
+    "07:35-08:35",
+    "10:35-11:35",
+    "16:05-18:05",
+    "19:35-21:35"
+   ]
+  },
+  {
+   "feeder": "LANDHI A",
+   "grid": "LANDHI",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "LANDHI B",
+   "grid": "LANDHI",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "METAL COMPLEX",
+   "grid": "LANDHI",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "POLE 1",
+   "grid": "LANDHI",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "QUAIDABAD SHOPPING CENTRE",
+   "grid": "LANDHI",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "RANGEEN CINEMA",
+   "grid": "LANDHI",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "RICE GRINDING (Ex-LANDHI TELEPHONE EXCHANGE)",
+   "grid": "LANDHI",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "SHER PAO RMU",
+   "grid": "LANDHI",
+   "slots": [
+    "07:35-08:35",
+    "10:35-11:35",
+    "16:05-18:05",
+    "19:35-21:35"
+   ]
+  },
+  {
+   "feeder": "SIDDIQ-E-AKBER",
+   "grid": "LANDHI",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "SOCIAL SECURITY",
+   "grid": "LANDHI",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "TRUST CERAMIC",
+   "grid": "LANDHI",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "ALKARAM SQUARE",
+   "grid": "LIAQUATABAD",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "APWA COLLEGE (MOOSA COLONY) (Ex-GOVT. SCHOOL)",
+   "grid": "LIAQUATABAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "C-1 AREA",
+   "grid": "LIAQUATABAD",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "CAFE MILLAT",
+   "grid": "LIAQUATABAD",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "FC4",
+   "grid": "LIAQUATABAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "GULBAHAR",
+   "grid": "LIAQUATABAD",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "ILYAS GOTH",
+   "grid": "LIAQUATABAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "LIAQAUTABAD 2",
+   "grid": "LIAQUATABAD",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "MASJID KHAIRRUL AMMAL",
+   "grid": "LIAQUATABAD",
+   "slots": [
+    "08:05-11:05",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "MUNAWWAR ENGINEERING",
+   "grid": "LIAQUATABAD",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "NAIRANG CINEMA",
+   "grid": "LIAQUATABAD",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "PWD PUMPING2",
+   "grid": "LIAQUATABAD",
+   "slots": [
+    "08:05-11:05",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "REHMANIA",
+   "grid": "LIAQUATABAD",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "SALMAN HEIGHT",
+   "grid": "LIAQUATABAD",
+   "slots": [
+    "08:05-11:05",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "SARAFA BAZAR SS",
+   "grid": "LIAQUATABAD",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "SUPER MARKET",
+   "grid": "LIAQUATABAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "TAYA HOTEL (EX-LIAQATABAD 1 )",
+   "grid": "LIAQUATABAD",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "TIMBER MARKET",
+   "grid": "LIAQUATABAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "ZEENAT SQUARE",
+   "grid": "LIAQUATABAD",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "ALVI ROAD",
+   "grid": "LYARI",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "ATMA RAM PRITAM DAS +",
+   "grid": "LYARI",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "BAGHDADI S/S",
+   "grid": "LYARI",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "BALOCH STAR RMU",
+   "grid": "LYARI",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "BEHAR PUMP",
+   "grid": "LYARI",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "BSK SCHOOL RMU",
+   "grid": "LYARI",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "CROWN CINEMA",
+   "grid": "LYARI",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "DOOSA WOOL",
+   "grid": "LYARI",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "FIDA HUSSAIN SHAIKHA ROAD +",
+   "grid": "LYARI",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "GHOSIA ROAD RMU",
+   "grid": "LYARI",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "GULISTAN COLONY",
+   "grid": "LYARI",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "HARI MASJID",
+   "grid": "LYARI",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "JUMMA BALOCH",
+   "grid": "LYARI",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "LYARI CENTRE 3",
+   "grid": "LYARI",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "LYARI ICE",
+   "grid": "LYARI",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "LYARI TELEPHONE EXCHANGE",
+   "grid": "LYARI",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "MACHAR COLONY",
+   "grid": "LYARI",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "NIGHT SLUM +",
+   "grid": "LYARI",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "QADIR KHAN RMU",
+   "grid": "LYARI",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "SHAH WALIULLAH",
+   "grid": "LYARI",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "ADAM HINGORA GOTH",
+   "grid": "MALIR",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "ALEEMABAD (Ex-INDUS MEHRAN)",
+   "grid": "MALIR",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "AMBER GARMENT",
+   "grid": "MALIR",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "BLOCK D",
+   "grid": "MALIR",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "DEH KATHORE",
+   "grid": "MALIR",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "KHALID PUMPING",
+   "grid": "MALIR",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "MALIR C",
+   "grid": "MALIR",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "MES-105",
+   "grid": "MALIR",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "NAFEES CINEMA",
+   "grid": "MALIR",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "SHAHEED CHOWK",
+   "grid": "MALIR",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "URDU NAGAR",
+   "grid": "MALIR",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "VERAVAL PATAN",
+   "grid": "MALIR",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "AZIZ BALOCH",
+   "grid": "MAURIPUR",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "CROWN GRINDING",
+   "grid": "MAURIPUR",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "DASHT",
+   "grid": "MAURIPUR",
+   "slots": [
+    "07:35-10:35",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "IA INDUSTRY",
+   "grid": "MAURIPUR",
+   "slots": [
+    "11:35-13:05",
+    "16:05-17:35",
+    "19:05-20:35",
+    "21:35-23:05"
+   ]
+  },
+  {
+   "feeder": "KANUPP PUMPING",
+   "grid": "MAURIPUR",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "LYARI EXPRESS WAY",
+   "grid": "MAURIPUR",
+   "slots": [
+    "07:35-10:35",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "MAURIPUR CENTER",
+   "grid": "MAURIPUR",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "MAXIMUS",
+   "grid": "MAURIPUR",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "PRACHA TEXTILE",
+   "grid": "MAURIPUR",
+   "slots": [
+    "07:35-09:05",
+    "14:35-16:05",
+    "17:35-19:35",
+    "20:35-21:35"
+   ]
+  },
+  {
+   "feeder": "TAI JEEN",
+   "grid": "MAURIPUR",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "YAHYA ENTERPRISE (Ex-HAJI LATIF)",
+   "grid": "MAURIPUR",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "AMBALA SWEET RMU (28-1-16)",
+   "grid": "MEHMOODABAD",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "AZAM BASTI",
+   "grid": "MEHMOODABAD",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "KDA TP-II",
+   "grid": "MEHMOODABAD",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "LAC BUS STOP",
+   "grid": "MEHMOODABAD",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "MASJID E AQSA",
+   "grid": "MEHMOODABAD",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "MEHMOODABAD ABC",
+   "grid": "MEHMOODABAD",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "PUMPING PMT 1 RMU",
+   "grid": "MEHMOODABAD",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "SITARA BAKERY RMU",
+   "grid": "MEHMOODABAD",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "ZORASTRIAN",
+   "grid": "MEHMOODABAD",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "BILAL MASJID RMU",
+   "grid": "MEMON GOTH",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "BURHANI GARDEN",
+   "grid": "MEMON GOTH",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "DEGREE SCIENCE COLLEGE",
+   "grid": "MEMON GOTH",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "FARHAT BAGH",
+   "grid": "MEMON GOTH",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "HUSSANI RMU",
+   "grid": "MEMON GOTH",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "KHAYABAN-E-MUHAMMED",
+   "grid": "MEMON GOTH",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "KHOKARAPARK RMU",
+   "grid": "MEMON GOTH",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "MEMON GOTH TELEPHONE EXCHANGE",
+   "grid": "MEMON GOTH",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "MULLA ESSE GOTH (EX-JALBANI GOTH)",
+   "grid": "MEMON GOTH",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "NAZAR ALI WELLS",
+   "grid": "MEMON GOTH",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "POLE 58 RMU",
+   "grid": "MEMON GOTH",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "REST HOUSE",
+   "grid": "MEMON GOTH",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "RIVER PMT",
+   "grid": "MEMON GOTH",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "ADULLAH SHAH GHAZI GOTH (Ex. AL-AZHAR GARDE",
+   "grid": "N KDA",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "DAWOOD COTTON",
+   "grid": "NEW LANDHI",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "JAMAL GARDEN (Ex-MANSEHRA COLONY)",
+   "grid": "NEW LANDHI",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "AL-HIRA",
+   "grid": "NORTH KARACHI",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "BANK ALFALAH",
+   "grid": "NORTH KARACHI",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "BARKAT MARKET",
+   "grid": "NORTH KARACHI",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "BEST VIEW (Ex-SURJANI POLE 1)",
+   "grid": "NORTH KARACHI",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "CAPTAIN MOIZ",
+   "grid": "NORTH KARACHI",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "GOLD SMITH",
+   "grid": "NORTH KARACHI",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "KHAYAM TOWN +",
+   "grid": "NORTH KARACHI",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "MARAQABA HALL",
+   "grid": "NORTH KARACHI",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "MUSLIM TOWN +",
+   "grid": "NORTH KARACHI",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "NICE BAKERS +",
+   "grid": "NORTH KARACHI",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "PEOPLE'S COLONY POLE",
+   "grid": "NORTH KARACHI",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "POLE 17 +",
+   "grid": "NORTH KARACHI",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "SECTOR 5-E",
+   "grid": "NORTH KARACHI",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "SHERANI ICE",
+   "grid": "NORTH KARACHI",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "ZAIBUNNISA COLLEGE",
+   "grid": "NORTH KARACHI",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "ALI GARH BAZAR",
+   "grid": "NORTH NAZIMABAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "ASGHAR ALI SHAH",
+   "grid": "NORTH NAZIMABAD",
+   "slots": [
+    "10:05-11:35",
+    "15:05-17:05",
+    "19:05-20:35",
+    "21:35-22:35"
+   ]
+  },
+  {
+   "feeder": "ASHRAF NAGAR",
+   "grid": "NORTH NAZIMABAD",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "BANARAS +",
+   "grid": "NORTH NAZIMABAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "BLOCK G",
+   "grid": "NORTH NAZIMABAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "CHANDNI CHOWK",
+   "grid": "NORTH NAZIMABAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "KATI PAHARI",
+   "grid": "NORTH NAZIMABAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "KHANDO GOTH",
+   "grid": "NORTH NAZIMABAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "MARYA HOMES",
+   "grid": "NORTH NAZIMABAD",
+   "slots": [
+    "10:05-13:35",
+    "15:05-18:35",
+    "19:35-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "MUSTAFABAD PUMPING STATION",
+   "grid": "NORTH NAZIMABAD",
+   "slots": [
+    "10:05-13:35",
+    "15:05-18:35",
+    "19:35-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "NATIONAL YOUTH CENTRE",
+   "grid": "NORTH NAZIMABAD",
+   "slots": [
+    "10:05-13:35",
+    "15:05-18:35",
+    "19:35-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "NAZIMABAD POST OFFICE",
+   "grid": "NORTH NAZIMABAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "ORANGI ICE",
+   "grid": "NORTH NAZIMABAD",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "PAHAR GANJ",
+   "grid": "NORTH NAZIMABAD",
+   "slots": [
+    "10:05-13:35",
+    "15:05-18:35",
+    "19:35-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "SHIPOWNER COLLEGE",
+   "grid": "NORTH NAZIMABAD",
+   "slots": [
+    "10:05-13:35",
+    "15:05-18:35",
+    "19:35-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "AL-MAROOF SWEETS",
+   "grid": "OLD GOLIMAR",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "ASIO AFRICAN",
+   "grid": "OLD GOLIMAR",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "DYER TEXTILE",
+   "grid": "OLD GOLIMAR",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "MAULA DAD VILLAGE",
+   "grid": "OLD GOLIMAR",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "OLD GOLIMAR",
+   "grid": "OLD GOLIMAR",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "SAF COMPANY",
+   "grid": "OLD GOLIMAR",
+   "slots": [
+    "07:35-09:05",
+    "14:35-16:05",
+    "17:35-19:35",
+    "20:35-21:35"
+   ]
+  },
+  {
+   "feeder": "SHAH-E-KARBALA +",
+   "grid": "OLD GOLIMAR",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "BEHAR COLONY",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "BENGAL OIL",
+   "grid": "OLD TOWN",
+   "slots": [
+    "11:35-13:05",
+    "16:05-17:35",
+    "19:05-20:35",
+    "21:35-23:05"
+   ]
+  },
+  {
+   "feeder": "COMMERCIAL COLD STORAGE",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "DENSO ROAD",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "GATEWAY (Ex-NOORANI APARTMENT)",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "GHANCHI PARA (Ex-ANA CROWN RMU)",
+   "grid": "OLD TOWN",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "GHARIB SHAH",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "HAJI ISMAIL",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "HAJI PEER MUHAMMAD",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "JUNAID TRADE CENTER",
+   "grid": "OLD TOWN",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "KWSB CHAKIWARA",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "LAWRENCE APPARTMENT",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "LEA MARKET RMU",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "LIBERTY OIL",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "LYARI FIRE BRIGADE",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "LYARI PUMPING",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "MIDPOINT",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "MOOSA LANE RMU",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "MUHAMMED ALI PARK",
+   "grid": "OLD TOWN",
+   "slots": [
+    "11:35-13:05",
+    "16:05-17:35",
+    "19:05-20:35",
+    "21:35-23:05"
+   ]
+  },
+  {
+   "feeder": "NAWABAD",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "NEW KUMHARWARA",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "OFFBEAT STREET",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "OKHAI MEMON",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "OLD HAJI CAMP",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "OLD TOWN RMU - 2",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "PAK ICE",
+   "grid": "OLD TOWN",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "RAMPAT ROAD",
+   "grid": "OLD TOWN",
+   "slots": [
+    "11:35-13:05",
+    "16:05-17:35",
+    "19:05-20:35",
+    "21:35-23:05"
+   ]
+  },
+  {
+   "feeder": "RAUF OIL",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "RISALA POLICE",
+   "grid": "OLD TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "AL-FATAH",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "BILLING ZONE",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "DATA CHOWK",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "07:35-09:05",
+    "14:35-16:05",
+    "17:35-19:35",
+    "20:35-21:35"
+   ]
+  },
+  {
+   "feeder": "DUA CHOWK",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "10:05-11:35",
+    "15:05-17:05",
+    "19:05-20:35",
+    "21:35-22:35"
+   ]
+  },
+  {
+   "feeder": "GHAZIABAD PUMPING",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "GULSHAN E HASSAM",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "HILAL-E-AHMER",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-11:05",
+    "15:05-17:05",
+    "19:05-20:35",
+    "21:35-22:35"
+   ]
+  },
+  {
+   "feeder": "HURRIYAT NAGAR",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "ISLAMIA COLONY",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "KHATAK RMU",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "KHWJA GHARIB NAWAZ",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "10:05-11:35",
+    "15:05-17:05",
+    "19:05-20:35",
+    "21:35-22:35"
+   ]
+  },
+  {
+   "feeder": "MASJID-E-QUBA",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "NISHAN E HAIDER",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "10:05-11:35",
+    "15:05-17:05",
+    "19:05-20:35",
+    "21:35-22:35"
+   ]
+  },
+  {
+   "feeder": "NOORI POLICE",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "PULIA WALA",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "QAZZAFI CHOWK",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-11:05",
+    "15:05-17:05",
+    "19:05-20:35",
+    "21:35-22:35"
+   ]
+  },
+  {
+   "feeder": "RK STUDIO",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "SABRI CHOWK",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-11:05",
+    "15:05-17:05",
+    "19:05-20:35",
+    "21:35-22:35"
+   ]
+  },
+  {
+   "feeder": "SHAH FAISAL CHOWK",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "10:05-11:35",
+    "15:05-17:05",
+    "19:05-20:35",
+    "21:35-22:35"
+   ]
+  },
+  {
+   "feeder": "SHAMSUDDIN",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "SM RASHEED",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "SPECIAL EDUCATION",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  },
+  {
+   "feeder": "TECHNICAL COLLEGE",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "ZAHOOR COUNCLER",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "ZIA-UL-HAQ COLONY",
+   "grid": "ORANGI TOWN",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "C- STATION",
+   "grid": "P R L",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "CHAKRA GOTH",
+   "grid": "P R L",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "IBRAHIM HADRI",
+   "grid": "P R L",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "ISLAMIC MISSION",
+   "grid": "P R L",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "LAKHNAO SOCIETY",
+   "grid": "P R L",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "MILL ROCK",
+   "grid": "P R L",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "NASIR COLONY",
+   "grid": "P R L",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "OMNI BUS",
+   "grid": "P R L",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "PARCO 3",
+   "grid": "P R L",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "POLE 70",
+   "grid": "P R L",
+   "slots": [
+    "10:35-14:35",
+    "15:35-19:05",
+    "20:05-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "SILVER TOWN",
+   "grid": "P R L",
+   "slots": [
+    "12:35-13:35",
+    "15:05-17:05",
+    "18:05-20:05",
+    "21:05-22:05"
+   ]
+  },
+  {
+   "feeder": "BILAL METAL",
+   "grid": "PIPRI EAST",
+   "slots": [
+    "07:35-11:05",
+    "14:05-16:05",
+    "17:05-21:05",
+    "23:05-01:35"
+   ]
+  },
+  {
+   "feeder": "AFZAL MOTOR",
+   "grid": "PORT QASIM",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "POLY TRADE",
+   "grid": "PORT QASIM",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "T&T PIPRI",
+   "grid": "PORT QASIM",
+   "slots": [
+    "08:35-11:35",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "ALAMGIR TRUST RMU",
+   "grid": "QAYYUMABAD",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "GHAZI TANNARY",
+   "grid": "QAYYUMABAD",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "KDA TP # 03",
+   "grid": "QAYYUMABAD",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "MADINA MASJID",
+   "grid": "QAYYUMABAD",
+   "slots": [
+    "07:35-09:05",
+    "14:35-16:05",
+    "17:35-19:35",
+    "20:35-21:35"
+   ]
+  },
+  {
+   "feeder": "MEHRAN TOWN",
+   "grid": "QAYYUMABAD",
+   "slots": [
+    "07:35-09:05",
+    "14:35-16:05",
+    "17:35-19:35",
+    "20:35-21:35"
+   ]
+  },
+  {
+   "feeder": "SECTOR 6B RMU (Ex- 6B MEHRAN TOWN)",
+   "grid": "QAYYUMABAD",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "SGS KARSAAZ",
+   "grid": "QAYYUMABAD",
+   "slots": [
+    "07:35-09:05",
+    "14:35-16:05",
+    "17:35-19:35",
+    "20:35-21:35"
+   ]
+  },
+  {
+   "feeder": "SHAIKH BROTHERS",
+   "grid": "QAYYUMABAD",
+   "slots": [
+    "07:35-09:05",
+    "14:35-16:05",
+    "17:35-19:35",
+    "20:35-21:35"
+   ]
+  },
+  {
+   "feeder": "A. HAROON PARK (Ex-HIJRAT COLONY-2)",
+   "grid": "QUEENS ROAD",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "BADSHAH KHAN RMU (Ex-PORT GRAND)",
+   "grid": "QUEENS ROAD",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "COTTON RESEARCH",
+   "grid": "QUEENS ROAD",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "HAJI CAMP",
+   "grid": "QUEENS ROAD",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "HARDING BRIDGE",
+   "grid": "QUEENS ROAD",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "HARMON MOHTA",
+   "grid": "QUEENS ROAD",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "HIJRAT COLONY-1",
+   "grid": "QUEENS ROAD",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "KAGHZI BAZAAR (Ex-SARAFA BAZAAR)",
+   "grid": "QUEENS ROAD",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "GRAIN GODOWN",
+   "grid": "R E C P",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "KING HATECHERY",
+   "grid": "R E C P",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "MUREE GOTH",
+   "grid": "R E C P",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "RAJA POULTRY FARM",
+   "grid": "R E C P",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "SIDRA CITY (Ex-PSO MARDAAN)",
+   "grid": "R E C P",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "USMAN GOTH (Ex-KDA FILTER PLANT)",
+   "grid": "R E C P",
+   "slots": [
+    "08:05-11:05",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "ACHANAK HOTEL",
+   "grid": "SHADMAN",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "AL GHAFOOR ATTRIUM",
+   "grid": "SHADMAN",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "COUNTRY TOWER",
+   "grid": "SHADMAN",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "FAIZA AVENUE",
+   "grid": "SHADMAN",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "GARISHON RMU",
+   "grid": "SHADMAN",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "IQBAL PLAZA",
+   "grid": "SHADMAN",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "KHATRI",
+   "grid": "SHADMAN",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "KNOWLEDGE SCHOOL",
+   "grid": "SHADMAN",
+   "slots": [
+    "08:05-11:05",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "LODHI HOUSE",
+   "grid": "SHADMAN",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "MODERN COMPLEX",
+   "grid": "SHADMAN",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "NAZIA SQUARE",
+   "grid": "SHADMAN",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "OCEAN LAWN RMU",
+   "grid": "SHADMAN",
+   "slots": [
+    "11:35-13:05",
+    "15:35-17:05",
+    "19:35-21:35",
+    "22:35-23:35"
+   ]
+  },
+  {
+   "feeder": "PENTIUM 4",
+   "grid": "SHADMAN",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "SEHAR PALACE",
+   "grid": "SHADMAN",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "SINDH TOWN (Ex- Sindhi Hotel)",
+   "grid": "SHADMAN",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "WHITE FLOWER",
+   "grid": "SHADMAN",
+   "slots": [
+    "08:05-11:05",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "ABIDABAD (Ex-MUSHTAQ 1)",
+   "grid": "SITE",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "AL WAJID TOWN",
+   "grid": "SITE",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "ASIM RMU (Ex. ASIM INDUSTRIES)",
+   "grid": "SITE",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "AURANGABAD (OLD FINE TEXTILE)",
+   "grid": "SITE",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "BAWANICHALI",
+   "grid": "SITE",
+   "slots": [
+    "07:35-10:35",
+    "14:35-17:35",
+    "18:35-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "BIJLI NAGAR",
+   "grid": "SITE",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "BISMILLAH HOTEL",
+   "grid": "SITE",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "FAIZ-UR-REHMAN",
+   "grid": "SITE",
+   "slots": [
+    "07:35-09:05",
+    "14:35-16:05",
+    "17:35-19:35",
+    "20:35-21:35"
+   ]
+  },
+  {
+   "feeder": "FRONTIER COLONY",
+   "grid": "SITE",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "GHOUSIA GRAVE YARD +",
+   "grid": "SITE",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "IBRAHIM ALI BHAI",
+   "grid": "SITE",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "MALIR POULTARY",
+   "grid": "SITE",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "METROVILLE",
+   "grid": "SITE",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "MUSHTAQ 1 (Ex-ABIDABAD)",
+   "grid": "SITE",
+   "slots": [
+    "07:35-09:05",
+    "14:35-16:05",
+    "17:35-19:35",
+    "20:35-21:35"
+   ]
+  },
+  {
+   "feeder": "ORANGI MEDICOS",
+   "grid": "SITE",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "RASHEED INDUSTRY",
+   "grid": "SITE",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "SIKANDER IRON",
+   "grid": "SITE",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "TOOBA MASJID (ex-SAIFULLAH RMU)",
+   "grid": "SITE",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "USMANIA COLONY",
+   "grid": "SITE",
+   "slots": [
+    "10:05-11:35",
+    "15:05-17:05",
+    "19:05-20:35",
+    "21:35-22:35"
+   ]
+  },
+  {
+   "feeder": "AHSAN MEDICAL",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "10:05-13:35",
+    "15:05-18:35",
+    "19:35-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "AL WATAN",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "ALEEM PARADISE",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "ANAMTA SOCIETY",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "BRIGHT STAR",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "DAIRY QUEEN + (Ex-RAHEEM GOTH)",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "DEH TAISER",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "08:05-11:05",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "EVER GREEN",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "10:05-13:35",
+    "15:05-18:35",
+    "19:35-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "GLOBAL CITY",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "GULSHAN E SHERAZ",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "HASSAN BROHI GOTH +",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "08:05-11:05",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "HAYAT BAIG +",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "10:05-13:35",
+    "15:05-18:35",
+    "19:35-23:05",
+    "00:35-02:05"
+   ]
+  },
+  {
+   "feeder": "HEALTH CARE POLE 80",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "KALA SCHOOL +",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "KANEEZ FATIMA",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "KHUDA KI BASTI",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "08:05-11:05",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "LAAL MARKET 23\\3",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "MIAN INSTITUTE + (Ex-DEH TAISER SUB STATION 4)",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "08:05-11:05",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "MICHAL ACADEMY",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "MONOTECHNICAL RMU",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "NOBLE POINT +",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "07:05-08:05",
+    "12:05-13:35",
+    "16:05-18:05",
+    "19:35-21:05"
+   ]
+  },
+  {
+   "feeder": "OAKLAND SCHOOL (Ex-POLE 19)",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "ROYAL CITY",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "SAIBAN",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "SHAH STADIUM + (Ex-DEH TAISER SUB STATION 5)",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "08:05-11:05",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "SIDDIQUI GOTH",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "08:05-11:05",
+    "12:35-15:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "STYLISH GARDEN",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "07:05-09:35",
+    "14:05-17:05",
+    "18:05-22:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "SULTAN PLAZA",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "SURJANI TELEPHONE EXCHANGE",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "08:05-09:35",
+    "14:35-15:35",
+    "17:35-19:35",
+    "20:35-22:05"
+   ]
+  },
+  {
+   "feeder": "WIN MARK",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "YOUSUF GOTH",
+   "grid": "SURJANI TOWN",
+   "slots": [
+    "08:35-12:35",
+    "13:35-15:05",
+    "16:05-20:05",
+    "21:05-23:35"
+   ]
+  },
+  {
+   "feeder": "ACIL",
+   "grid": "VALIKA",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "AL-MUMTAZ",
+   "grid": "VALIKA",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "BADAR MASJID",
+   "grid": "VALIKA",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "BLUE BIRD",
+   "grid": "VALIKA",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "EDHI CLINIC",
+   "grid": "VALIKA",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "GLAMOUR MARBLE",
+   "grid": "VALIKA",
+   "slots": [
+    "07:35-09:05",
+    "14:35-16:05",
+    "17:35-19:35",
+    "20:35-21:35"
+   ]
+  },
+  {
+   "feeder": "HANIF SHAH",
+   "grid": "VALIKA",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "HIKMAT INSTITUTE",
+   "grid": "VALIKA",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "KHAWAJA AJMAIR NAGRI",
+   "grid": "VALIKA",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "LAKHANI",
+   "grid": "VALIKA",
+   "slots": [
+    "07:35-09:05",
+    "14:35-16:05",
+    "17:35-19:35",
+    "20:35-21:35"
+   ]
+  },
+  {
+   "feeder": "LEPROSY HOSPITAL",
+   "grid": "VALIKA",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "MARBLE INDUSTRY",
+   "grid": "VALIKA",
+   "slots": [
+    "07:35-09:05",
+    "14:35-16:05",
+    "17:35-19:35",
+    "20:35-21:35"
+   ]
+  },
+  {
+   "feeder": "MIAN WALI",
+   "grid": "VALIKA",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "POLE 30",
+   "grid": "VALIKA",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "POLE 49",
+   "grid": "VALIKA",
+   "slots": [
+    "09:35-11:05",
+    "15:05-17:05",
+    "19:05-20:35",
+    "21:35-22:35"
+   ]
+  },
+  {
+   "feeder": "POLE 62",
+   "grid": "VALIKA",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "QASBA PUMPING",
+   "grid": "VALIKA",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "RAITI PAHAR",
+   "grid": "VALIKA",
+   "slots": [
+    "07:35-09:05",
+    "14:35-16:05",
+    "17:35-19:35",
+    "20:35-21:35"
+   ]
+  },
+  {
+   "feeder": "SHADMAN TOWN",
+   "grid": "VALIKA",
+   "slots": [
+    "07:35-09:05",
+    "14:35-16:05",
+    "17:35-19:35",
+    "20:35-21:35"
+   ]
+  },
+  {
+   "feeder": "SULTANABAD PUMPING",
+   "grid": "VALIKA",
+   "slots": [
+    "09:35-10:35",
+    "11:35-15:35",
+    "16:35-20:35",
+    "21:35-00:35"
+   ]
+  },
+  {
+   "feeder": "TALHA QAZI",
+   "grid": "VALIKA",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "CHEEZALABAD (Ex-HUMAYUN SAGHIR(Ex-MOSSA DA",
+   "grid": "W HUB CHOWKI",
+   "slots": [
+    "07:05-09:35",
+    "12:35-16:05",
+    "17:35-21:05",
+    "23:35-02:05"
+   ]
+  },
+  {
+   "feeder": "FALAK NOOR",
+   "grid": "WEST WHARF",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "IKHLAQ CHOWK (Ex-MASJID-E-AQSA)",
+   "grid": "WEST WHARF",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "SEA MILL",
+   "grid": "WEST WHARF",
+   "slots": [
+    "07:05-09:35",
+    "11:05-14:05",
+    "16:05-19:35",
+    "20:35-23:35"
+   ]
+  },
+  {
+   "feeder": "SLAUGHTER HOUSE",
+   "grid": "WEST WHARF",
+   "slots": [
+    "09:35-12:35",
+    "13:35-16:05",
+    "17:05-21:05",
+    "22:05-00:35"
+   ]
+  }
+ ]
+}
